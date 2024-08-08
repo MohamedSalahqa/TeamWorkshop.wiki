@@ -1,4 +1,4 @@
-#  Welcome to the products page
+Welcome to the products page
 
 
 ## Links
