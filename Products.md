@@ -1,11 +1,16 @@
 #  Welcome to the products page
 
-### https://automationexercise.com/products
+
+## Links
+ https://automationexercise.com/products
+
+
+## Images
 
  ![image](https://github.com/user-attachments/assets/e36dc517-4054-4249-83a6-3a0dd1a43ddd)
 
 
 
 
-### Full-page video
- https://nimb.ws/M3w9Hhx
+## Videos
+ [prod2automationexercise.com-2024.08.08-16_55_31.webm](https://github.com/user-attachments/assets/b6a2f21c-0f66-45f7-af34-a4cdfb5f3e08)
